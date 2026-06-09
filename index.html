@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Syafaat Net | Satu RT Satu Mitra</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="bg-slate-50">
+<!-- Navbar -->
+<nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+    <div class="container mx-auto px-6 py-4">
+
+        <div class="flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+
+                <img src="assets/logo.png"
+                     alt="Syafaat Net"
+                     class="h-10">
+
+                <div>
+                    <h1 class="font-bold text-xl text-blue-600">
+                        Syafaat Net
+                    </h1>
+
+                    <p class="text-xs text-gray-500">
+                        Satu RT Satu Mitra
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Menu -->
+            <!-- Menu Desktop -->
+
+<div class="hidden md:flex gap-8 text-gray-700">
+
+    <a href="#tentang" class="hover:text-blue-600">Tentang</a>
+
+    <a href="#keunggulan" class="hover:text-blue-600">Keunggulan</a>
+
+    <a href="#cakupan" class="hover:text-blue-600">Cakupan</a>
+
+    <a href="#kemitraan" class="hover:text-blue-600">Kemitraan</a>
+
+</div>
+
+<!-- Kanan Navbar -->
+
+<div class="flex items-center gap-3">
+
+    <a href="#daftar"
+       class="hidden md:block bg-green-500 text-white px-5 py-2 rounded-xl hover:bg-green-600 hover:scale-105 transition duration-300">
+
+        Daftar Mitra
+
+    </a>
+
+    <button id="menu-btn"
+            class="md:hidden text-3xl font-bold">
+
+        ☰
+
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+</nav>
+<!-- Mobile Menu -->
+
+<!-- Mobile Menu -->
+
+<div id="mobile-menu"
+     class="hidden bg-white shadow-md md:hidden">
+
+    <div class="flex flex-col p-6 space-y-4">
+
+        <a href="#tentang">Tentang</a>
+
+        <a href="#keunggulan">Keunggulan</a>
+
+        <a href="#cakupan">Cakupan</a>
+
+        <a href="#kemitraan">Kemitraan</a>
+
+        <a href="#daftar"
+           class="bg-green-500 text-white text-center py-3 rounded-xl">
+
+            Daftar Mitra
+
+        </a>
+
+    </div>
+
+</div>
+<!-- Hero Section -->
+
+<section class="pt-40 pb-20 bg-gradient-to-r from-blue-50 to-green-50">
+
+    <div class="container mx-auto px-6">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- Text -->
+
+            <div>
+
+                <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm">
+
+                    🚀 Internet Desa Berbasis Kemitraan
+
+                </span>
+
+                <h1 class="text-5xl font-bold mt-6 leading-tight">
+
+                    Membangun Jaringan Internet
+                    <span class="text-blue-600">
+                        Berbasis Komunitas
+                    </span>
+
+                </h1>
+
+                <p class="text-gray-600 mt-6 text-lg">
+
+                    Syafaat Net menghadirkan layanan internet
+                    melalui konsep
+                    <strong>Satu RT Satu Mitra</strong>
+                    untuk menciptakan akses internet yang lebih dekat,
+                    cepat, dan terjangkau.
+
+                </p>
+
+                <div class="flex gap-4 mt-8">
+
+                    <a href="#daftar"
+                       class="bg-green-500 text-white px-6 py-3 rounded-xl hover:bg-green-600 hover:scale-105 transition duration-300">
+                        
+                        Daftar Mitra
+
+                    </a>
+
+                    <a href="#cakupan"
+                         class="border border-blue-500 text-blue-500 px-6 py-3 rounded-xl hover:bg-blue-500 hover:text-white transition duration-300">
+
+                          Lihat Cakupan
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Image -->
+
+            <div>
+
+                <img src="assets/images/hero.png"
+                     alt="Hero"
+                     class="w-full rounded-3xl shadow-xl">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Statistik -->
+
+<section class="py-16 bg-white">
+
+    <div class="container mx-auto px-6">
+
+        <div class="grid md:grid-cols-4 gap-6 text-center">
+
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-sm">
+                <h2 class="text-4xl font-bold text-blue-600">4</h2>
+                <p class="text-gray-600 mt-2">Kecamatan</p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-sm">
+                <h2 class="text-4xl font-bold text-green-500">20</h2>
+                <p class="text-gray-600 mt-2">Desa</p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-sm">
+                <h2 class="text-4xl font-bold text-blue-600">100+</h2>
+                <p class="text-gray-600 mt-2">Mitra RT</p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-sm">
+                <h2 class="text-4xl font-bold text-green-500">2500+</h2>
+                <p class="text-gray-600 mt-2">Pelanggan</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Tentang Kami -->
+
+<section id="tentang" class="py-24">
+
+    <div class="container mx-auto px-6">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+
+                <img src="assets/images/about.png"
+                     alt="Tentang Kami"
+                     class="w-full">
+
+            </div>
+
+            <div>
+
+                <span class="text-green-500 font-semibold">
+                    TENTANG KAMI
+                </span>
+
+                <h2 class="text-4xl font-bold mt-4">
+
+                    Membangun Akses Internet dan Peluang Usaha
+
+                </h2>
+
+                <p class="text-gray-600 mt-6 leading-relaxed">
+
+                    Syafaat Net adalah penyedia layanan internet berbasis
+                    kemitraan yang menghubungkan teknologi dengan
+                    pemberdayaan masyarakat.
+
+                </p>
+
+                <p class="text-gray-600 mt-4 leading-relaxed">
+
+                    Melalui konsep
+                    <strong>Satu RT Satu Mitra</strong>,
+                    setiap wilayah memiliki mitra lokal yang bertanggung
+                    jawab terhadap pelayanan internet sehingga layanan
+                    menjadi lebih dekat, cepat, dan terpercaya.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Keunggulan -->
+
+<section id="keunggulan" class="py-24 bg-white">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <h2 class="text-4xl font-bold">
+                Mengapa Memilih Syafaat Net?
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+                Solusi internet modern berbasis kemitraan lokal.
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-6">
+
+            <div class="bg-slate-50 p-8 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3">
+                    🚀 Internet Stabil
+                </h3>
+
+                <p class="text-gray-600">
+                    Koneksi yang andal untuk kebutuhan sehari-hari.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3">
+                    🤝 Peluang Usaha
+                </h3>
+
+                <p class="text-gray-600">
+                    Membuka kesempatan menjadi mitra resmi.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3">
+                    📍 Dekat Pelanggan
+                </h3>
+
+                <p class="text-gray-600">
+                    Pelayanan lebih cepat karena dikelola lokal.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3">
+                    📊 Monitoring
+                </h3>
+
+                <p class="text-gray-600">
+                    Sistem pengelolaan yang terintegrasi.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Cara Kerja -->
+
+<section id="kemitraan" class="py-24">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-green-500 font-semibold">
+                MODEL KEMITRAAN
+            </span>
+
+            <h2 class="text-4xl font-bold mt-4">
+
+                Satu RT Satu Mitra
+
+            </h2>
+
+            <p class="text-gray-600 mt-4 max-w-3xl mx-auto">
+
+                Setiap wilayah memiliki satu mitra resmi yang bertugas
+                mengelola pelanggan, membantu pelayanan, dan menjadi
+                penghubung antara masyarakat dengan Syafaat Net.
+
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-6">
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+                <div class="text-4xl mb-4">📝</div>
+                <h3 class="font-bold">Daftar</h3>
+                <p class="text-sm text-gray-500 mt-2">
+                    Mengajukan diri sebagai mitra.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+                <div class="text-4xl mb-4">✅</div>
+                <h3 class="font-bold">Verifikasi</h3>
+                <p class="text-sm text-gray-500 mt-2">
+                    Pengecekan wilayah dan data.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+                <div class="text-4xl mb-4">🎓</div>
+                <h3 class="font-bold">Pelatihan</h3>
+                <p class="text-sm text-gray-500 mt-2">
+                    Pembekalan dasar kemitraan.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+                <div class="text-4xl mb-4">🚀</div>
+                <h3 class="font-bold">Aktivasi</h3>
+                <p class="text-sm text-gray-500 mt-2">
+                    Menjadi mitra resmi.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+                <div class="text-4xl mb-4">🤝</div>
+                <h3 class="font-bold">Melayani</h3>
+                <p class="text-sm text-gray-500 mt-2">
+                    Mengelola pelanggan di wilayah.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Cakupan Area -->
+
+<section id="cakupan" class="py-24 bg-white">
+
+    <div class="container mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-blue-600 font-semibold">
+                CAKUPAN AREA
+            </span>
+
+            <h2 class="text-4xl font-bold mt-4">
+
+                Jaringan Syafaat Net
+
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+
+                Syafaat Net terus berkembang melalui jaringan mitra
+                yang tersebar di berbagai wilayah Kabupaten Kendal.
+
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <!-- Pegandon -->
+            <div class="bg-slate-50 p-8 rounded-2xl">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                    Kecamatan Pegandon
+                </h3>
+
+                <ul class="space-y-2 text-gray-700">
+                    <li>✅ Penanggulan</li>
+                    <li>✅ Pucangrejo</li>
+                    <li>✅ Gubugsari</li>
+                    <li>✅ Tegorejo</li>
+                    <li>✅ Pesawahan</li>
+                </ul>
+
+            </div>
+
+            <!-- Kendal -->
+            <div class="bg-slate-50 p-8 rounded-2xl">
+
+                <h3 class="text-2xl font-bold text-green-500 mb-4">
+                    Kecamatan Kendal
+                </h3>
+
+                <ul class="space-y-2 text-gray-700">
+                    <li>✅ Candiroto</li>
+                    <li>✅ Ketapang</li>
+                    <li>✅ Bandengan</li>
+                    <li>✅ Karangsari</li>
+                </ul>
+
+            </div>
+
+            <!-- Brangsong -->
+            <div class="bg-slate-50 p-8 rounded-2xl">
+
+                <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                    Kecamatan Brangsong
+                </h3>
+
+                <ul class="space-y-2 text-gray-700">
+                    <li>✅ Sidorejo</li>
+                    <li>✅ Turunrejo</li>
+                    <li>✅ Tunggulsari</li>
+                    <li>✅ Brangsong</li>
+                    <li>✅ Purwokerto</li>
+                    <li>✅ Tosari</li>
+                </ul>
+
+            </div>
+
+            <!-- Patebon -->
+            <div class="bg-slate-50 p-8 rounded-2xl">
+
+                <h3 class="text-2xl font-bold text-green-500 mb-4">
+                    Kecamatan Patebon
+                </h3>
+
+                <ul class="space-y-2 text-gray-700">
+                    <li>✅ Purwokerto</li>
+                    <li>✅ Jambearum</li>
+                    <li>✅ Bangunsari</li>
+                    <li>✅ Bulugede</li>
+                    <li>✅ Lanji</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Daftar Mitra -->
+
+<section id="daftar" class="py-24">
+
+    <div class="container mx-auto px-6 max-w-4xl">
+
+        <div class="text-center mb-12">
+
+            <span class="text-green-500 font-semibold">
+                DAFTAR MITRA
+            </span>
+
+            <h2 class="text-4xl font-bold mt-4">
+                Bergabung Menjadi Mitra Syafaat Net
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+                Isi formulir berikut untuk mengajukan kemitraan di wilayah Anda.
+            </p>
+
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-lg">
+
+            <form>
+
+                <div class="grid md:grid-cols-2 gap-6">
+
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            Nama Lengkap
+                        </label>
+
+                        <input type="text"
+                               placeholder="Masukkan nama lengkap"
+                               class="w-full border rounded-xl px-4 py-3">
+                    </div>
+
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            Nomor WhatsApp
+                        </label>
+
+                        <input type="text"
+                               placeholder="08xxxxxxxxxx"
+                               class="w-full border rounded-xl px-4 py-3">
+                    </div>
+
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            Kecamatan
+                        </label>
+
+                        <input type="text"
+                               placeholder="Contoh: Pegandon"
+                               class="w-full border rounded-xl px-4 py-3">
+                    </div>
+
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            Desa
+                        </label>
+
+                        <input type="text"
+                               placeholder="Contoh: Penanggulan"
+                               class="w-full border rounded-xl px-4 py-3">
+                    </div>
+
+                </div>
+
+                <div class="mt-6">
+
+                    <label class="block mb-2 font-medium">
+                        Alamat Lengkap
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        placeholder="Masukkan alamat lengkap"
+                        class="w-full border rounded-xl px-4 py-3"></textarea>
+
+                </div>
+
+                <div class="mt-6">
+
+                    <label class="block mb-2 font-medium">
+                        Alasan Menjadi Mitra
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        placeholder="Ceritakan alasan Anda ingin menjadi mitra"
+                        class="w-full border rounded-xl px-4 py-3"></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="mt-8 w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl transition duration-300">
+
+                    Kirim Pendaftaran
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
